@@ -1,0 +1,33 @@
+allprojects {
+    repositories {
+        // Añadimos el espejo oficial de almacenamiento de Flutter arriba de todo
+        maven { url "https://storage.flutter-io.cn/download.flutter.io" }
+        maven { url "https://maven.aliyun.com/repository/google" }
+        maven { url "https://maven.aliyun.com/repository/public" }
+        google()
+        mavenCentral()
+    }
+
+    buildscript {
+        repositories {
+            maven { url "https://storage.flutter-io.cn/download.flutter.io" }
+            maven { url "https://maven.aliyun.com/repository/google" }
+            maven { url "https://maven.aliyun.com/repository/public" }
+            google()
+            mavenCentral()
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+subprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty('android')) {
+            project.android {
+                compileSdk = 36
+            }
+        }
+    }
+}

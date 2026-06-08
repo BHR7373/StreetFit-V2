@@ -1,0 +1,42 @@
+# Flutter/Dart
+.dart_tool/
+.pub/
+.packages
+pubspec.lock
+build/
+*.lock
+*.iml
+*.iws
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Android
+android/.gradle/
+android/local.properties
+android/**/gradle-wrapper.jar
+android/captures/
+android/.idea/
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+ios/.generated/
+ios/Flutter/Generated.xcconfig
+
+# Web
+build/web/
+
+# Mac
+.DS_Store
+
+# Keys y secrets (IMPORTANTE)
+*.key
+*.p12
+*.jks
+google-services.json
+GoogleService-Info.plist
+*.env
